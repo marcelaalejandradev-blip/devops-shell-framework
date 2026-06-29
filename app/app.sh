@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-Practica Shell + DevOps - Manual instructor
 set -euo pipefail
 APP_NAME="DevOps Shell Framework"
 HOSTNAME_VALUE=$(hostname)
