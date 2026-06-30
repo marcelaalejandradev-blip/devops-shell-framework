@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
+
+APP_VERSION="${APP_VERSION:-1.0.0}"
+echo "Generando index.html (versión ${APP_VERSION})"
+
 APP_NAME="DevOps Shell Framework"
 HOSTNAME_VALUE=$(hostname)
 DATE_VALUE=$(date '+%Y-%m-%d %H:%M:%S')
@@ -13,6 +17,7 @@ cat > app/index.html <<HTML
 </head>
 <body>
   <h1>${APP_NAME}</h1>
+  <p>Versión: ${APP_VERSION}</p>
   <p>Generado por Shell Scripting.</p>
   <ul>
     <li>Servidor: ${HOSTNAME_VALUE}</li>
