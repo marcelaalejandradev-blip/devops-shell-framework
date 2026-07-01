@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: devops-shell-framework
 spec:
-  replicas: 1
+  replicas: 2
   selector:
     matchLabels:
       app: devops-shell-framework
