@@ -25,3 +25,5 @@ curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-
 sudo install minikube-linux-amd64 /usr/local/bin/minikube
 rm -f minikube-linux-amd64
 echo "[OK] Herramientas instaladas. Cierra y abre sesion para usar Docker sin sudo."
+echo "Instalando node js"
+sudo apt install nodejs
